@@ -1,0 +1,17 @@
+[package]
+name = "Referral-basedLearningRewards–Invitefriendsandearn"
+version = "1.0.0"
+authors = []
+
+[addresses]
+
+MyModule = "aa45301998953ea6897753f21eec0a589918bb912b1fa71c58e43e1bf0c95411"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
